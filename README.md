@@ -1,7 +1,12 @@
 # Emergency response planner (AI Practicum, assignment 1)
 
+Requires Python 3.9 or newer.
+
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+
 python run.py scenarios/Scenario1      # writes output/Scenario1/plan.json and statistics.txt
 python -m pytest -q                    # tests
 ```
